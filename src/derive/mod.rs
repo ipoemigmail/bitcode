@@ -6,7 +6,7 @@ use core::num::NonZeroUsize;
 
 mod array;
 mod atomic;
-pub(crate) mod convert;
+pub mod convert;
 mod duration;
 mod empty;
 mod impls;

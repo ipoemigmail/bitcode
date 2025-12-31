@@ -21,7 +21,7 @@ macro_rules! impl_convert {
 pub(crate) use impl_convert;
 
 // Like [`From`] but we can implement it ourselves.
-pub(crate) trait ConvertFrom<T>: Sized {
+pub trait ConvertFrom<T>: Sized {
     fn convert_from(value: T) -> Self;
 }
 
